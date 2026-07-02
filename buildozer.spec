@@ -10,9 +10,8 @@ requirements = python3,kivy,arabic-reshaper,python-bidi
 android.extra_srcs = B Mitra.ttf
 android.permissions = INTERNET
 android.api = 34
-android.ndk = 23b
-android.sdk = 33
-
+android.minapi = 24
+android.ndk = 28c
 [buildozer]
 log_level = 2
 warn_on_root = 1
